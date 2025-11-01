@@ -1,5 +1,4 @@
 import Image from 'next/image'
-import Log from "../../../public/logo.png"
 import Link from "next/link";
 import Container from "./Container";
 

@@ -57,7 +57,7 @@ export const cardsData = [
 
 export interface CardItem {
   id: number;
-  img: any;
+  img: string;
   name: string;
   description: string;
   aosDelay: string;
